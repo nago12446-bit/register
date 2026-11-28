@@ -1,4 +1,9 @@
 {
-  "owner": { "username": "nago12446-bit" },
-  "records": { "CNAME": "custom-domains.chatgpt.site" }
+  "owner": {
+    "username": "nago12446-bit",
+    "email": "nago12445@gmail.com"
+  },
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  }
 }
